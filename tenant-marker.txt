@@ -1,0 +1,4 @@
+CLAYTON-TENANT-A
+Workspace: A
+Purpose: Authorized security testing
+Test marker: A-TEST-2026
